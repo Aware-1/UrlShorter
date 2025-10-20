@@ -1,0 +1,22 @@
+# Build artifacts
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio working files
+.vs/
+
+# Logs
+*.log
+
+# Generated files
+[Mm]igrations/
+
+# OS
+Thumbs.db
+.DS_Store
